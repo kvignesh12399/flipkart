@@ -1,0 +1,54 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/*#content:hover{
+    color: red;
+    font-size: 20px;
+    transition: 0.5s;
+    background-color: black;
+}*/
+
+#content:hover{
+    background-color: aqua;
+    cursor: pointer;
+}
+
+#content{
+    background-color: yellow;
+}
+#dropdown{
+    /*background-color: black;*/
+    color: aliceblue;
+    width: 50px;
+    height: 140px;
+
+    text-align: center;
+    display: none;
+    
+    align-items: end;
+    line-height: 30px;    
+    position: absolute;
+}
+
+#content:hover #dropdown{
+    /*display: block;*/
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    position: absolute;
+}
+
+#parent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#whiteBox{
+    background-color: red;
+    height: 100px;
+    width: 100%;
+}
